@@ -1,0 +1,1 @@
+O Java é considerado universal graças a JVM que permite qualquer sistema operacional rodar a própria, desde que a maquina tenha a JVM.

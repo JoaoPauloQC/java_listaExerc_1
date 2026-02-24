@@ -1,0 +1,1 @@
+Código fonte -> Compilação -> Bytecode -> JVM 

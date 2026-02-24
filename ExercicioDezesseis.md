@@ -1,0 +1,1 @@
+Código fonte é o código feito pelo programador enquanto o bytecode é o gerado pelo java para a jvm interpretar;

@@ -1,0 +1,1 @@
+A saída será 10 por que o b resgatou o valor de a quando ele era 10.

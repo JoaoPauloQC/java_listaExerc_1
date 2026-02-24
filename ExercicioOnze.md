@@ -1,0 +1,1 @@
+Metodos estáticos ( com a nomeclatura "static" ) são metódos que são chamados sem a instância de um objeto, então a jvm busca o metódo main sem instanciar aquela classe.

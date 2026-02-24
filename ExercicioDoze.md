@@ -1,0 +1,1 @@
+O seguinte erro aparece: "The public type *Nome do metodo must be defined in its own file"

@@ -1,0 +1,1 @@
+O tipo primitivo int declara somente números inteiros enquanto o double guarda numeros não inteiros ( com casas decimais ).
